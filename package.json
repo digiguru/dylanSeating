@@ -6,7 +6,7 @@
         "express": "^5.3.0",
         "express-rate-limit": "^8.7.4",
         "jquery": "^4.0.0",
-        "mongoose": "^9.12.1",
+        "mongoose": "^9.12.2",
         "raphael": "^2.3.0",
         "redis": "^6.3.1",
         "socket.io": "^4.8.4",
